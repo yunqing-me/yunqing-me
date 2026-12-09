@@ -6,7 +6,7 @@ My research asks how models learn from limited data, how they hold up against un
 
 ### Selected works
 
-- [**CodeDance**](https://github.com/CodeDance-VL/CodeDance) — Think with images through code, with adaptive tool use. *CVPR*
+- [**CodeDance**](https://github.com/CodeDance-VL/CodeDance) — Adaptive visual coding for thinking with images. *CVPR*
 
 - [**GenLIP**](https://github.com/YanFangCS/GenLIP) — Generative multimodal pre-training. *ECCV*
 
@@ -14,7 +14,7 @@ My research asks how models learn from limited data, how they hold up against un
   
 - [**AdAM**](https://yunqing-me.github.io/AdAM/) — Adaptive parameter-efficient generative fine-tuning. *NeurIPS*
   
-- [**AttackVLM**](https://yunqing-me.github.io/AttackVLM/) — Frontier risk evaluation for VLMs with pixel-only, black-box targeted attack. *NeurIPS*
+- [**AttackVLM**](https://yunqing-me.github.io/AttackVLM/) — Frontier risk injection for VLMs with pixel-only, black-box targeted attack. *NeurIPS*
   
 - [**ThinkGen**](https://github.com/jiaosiyuu/ThinkGen) — Reasoning for visual generation. *CVPR*
   
